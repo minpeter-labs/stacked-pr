@@ -1,4 +1,11 @@
-// Public entrypoint. Pieces are filled in by later PRs in the stack.
+import { parse } from "./parser.js";
+import { evaluateNode } from "./evaluator.js";
+
+/**
+ * Evaluate an arithmetic expression.
+ * @param {string} source e.g. "2 * (3 + 4)"
+ * @returns {number}
+ */
 export function evaluate(source) {
-  throw new Error(`not implemented yet: ${source}`);
+  return evaluateNode(parse(source));
 }
