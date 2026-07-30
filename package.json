@@ -6,5 +6,8 @@
   "main": "src/index.js",
   "scripts": {
     "test": "node --test"
+  },
+  "bin": {
+    "calc": "bin/calc.js"
   }
 }
